@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  
+  <parameter name="username" value="qwerty@gmail.com"></parameter>
+  <parameter name="password" value="qwerty"></parameter>
+  
+    <classes>
+      <class name="testNG_package.Params_fb"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
